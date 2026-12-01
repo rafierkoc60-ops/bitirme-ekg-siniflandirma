@@ -33,4 +33,4 @@ Bu çalışmada, MIT-BIH Aritmi veri tabanındaki sınıf dengesizliğinin (öze
 - `ekg_siniflandirma_modelleri.py`: DS1/DS2 ayrımı, model eğitimleri ve CSV üretim scripti.
 - `karsilastirma_tablosu.csv`: 3 modelin tüm sınıf metriklerini içeren sonuç dosyası.
 - `karsilastirma_matrisleri.png`: 3 modele ait normalize karmaşıklık matrisleri.
-- `Bitirme_Projesi_Rapor_Taslagi.pdf`: MÜDEK standartlarına uygun dönem proje raporu taslağı.
+- `Bitirme_Projesi_Raporu.pdf`: MÜDEK standartlarına uygun dönem proje raporu taslağı.
